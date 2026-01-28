@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function revshow(){
+            let inp = document.getElementById("inp").value;
+            let valueSplit = inp.split(" ");
+            let res ='';
+            for (let index = 0; index < valueSplit.length; index++) {
+                let rw = valueSplit[index].split("").reverse();
+                let jn = rw.join("") + " ";
+                res += jn;
+            }
+            
+            document.getElementById("result").innerHTML = res;
+
+        }
+    </script>
+    Enter the sentence:
+    <input type="text" id = "inp">
+    <br>
+    <button onclick="revshow()">SHOW</button>
+    <br>
+    <h3 id="result"></h3>
+</body>
+</html>
